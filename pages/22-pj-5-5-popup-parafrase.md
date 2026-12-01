@@ -5,7 +5,7 @@
 <Shot id="pj-paraphrase" :clicks="$clicks" />
 
 <!--
-Menekan tombol Isi parafrase tadi membuka popup ini. PJ menulis satu parafrase untuk satu RK, dengan target dan capaian berupa angka.
+Menekan tombol Isi parafrase tadi membuka popup ini. PJ menulis satu parafrase atau lebih untuk satu RK. Tiap entri punya target, satuan, dan capaian sendiri, dan persen RK adalah rata-rata persen entrinya. Di Tabel Rapat, PJ, pimpinan, dan admin dapat mengklik RK untuk melihat kegiatan anggota; anggota hanya melihat hasil parafrase.
 [click] Pertama, di kiri ada kontribusi tiap anggota. PJ membaca, lalu bisa mengambil kalimatnya.
 [click] Kedua, di kanan PJ menulis parafrase sendiri. Tidak ada isi otomatis, karena ini memang butuh penilaian PJ.
 [click] Ketiga, target, satuan, dan capaian untuk RK itu, berupa angka.
