@@ -11,5 +11,5 @@ Alur anggota mulai dari sini: Rekap Mingguan, dan yang pertama tampil adalah daf
 [click] Ketiga, Capaian terisi menunjukkan berapa kegiatan yang sudah diisi capaiannya.
 [click] Keempat, Terkirim ke atasan menunjukkan berapa kegiatan yang sudah dikirim.
 [click] Kelima, status bulan itu. Belum ditulis artinya masih ada capaian yang belum diisi.
-[click] Keenam, bulan yang sedang berjalan ditandai Sekarang. Klik satu bulan untuk lanjut ke daftar minggunya. Daftar minggu bentuknya sama: kolom Kegiatan, Capaian terisi, dan Terkirim, sekarang per minggu, jadi tidak perlu membuka banyak lembar. Klik satu minggu untuk membuka detailnya.
+[click] Keenam, bulan yang sedang berjalan ditandai Sekarang. Klik satu bulan untuk lanjut ke daftar minggunya. Daftar minggu bentuknya sama: kolom Kegiatan, Capaian terisi, dan Terkirim, sekarang per minggu, jadi tidak perlu membuka banyak lembar. Klik satu minggu untuk membuka detailnya. Di detail minggu, tombol panah di samping tanggal menggeser ke minggu sebelumnya atau sesudahnya.
 -->
