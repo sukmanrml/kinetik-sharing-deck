@@ -9,5 +9,5 @@ Sekarang sisi PJ. Ini rekap satu minggu untuk satu tim, dengan data tim MTI.
 [click] Pertama, PJ memilih tim yang ia pimpin.
 [click] Kedua, kegiatan semua anggota ada dalam satu tabel. Tidak ada lagi lembar Excel yang harus dikumpulkan.
 [click] Ketiga, status tiap kegiatan, misalnya Terkirim ke atasan.
-[click] Keempat, kalau masih butuh Excel untuk bahan rapat, tinggal download dari sini.
+[click] Keempat, kalau masih butuh Excel untuk bahan rapat, tinggal download dari sini. Di layar, Tabel Rapat cukup menampilkan Tim, RK, Uraian, Target, Realisasi, dan Capaian. Klik sebuah RK untuk popup berisi semua kolom Excel, lalu Detail untuk target dan realisasi tiap anggota.
 -->
