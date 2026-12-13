@@ -1,7 +1,7 @@
 # Tambahan November (1 dari 7)
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.5rem">
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Isi Capaian Bulanan</b><br>Bulan yang sudah lewat diisi sekali dalam satu tabel. kipApp ikut diperbarui dalam simpanan yang sama, jadi tidak bolak-balik.</div>
+<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Isi Capaian Bulanan</b><br>Bulan yang sudah lewat diisi sekali dalam satu tabel, lewat tombol "Isi capaian sebulan" di Rekap Mingguan. kipApp ikut diperbarui dalam simpanan yang sama, jadi tidak bolak-balik.</div>
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>RK tambahan</b><br>Pekerjaan di luar RK tim punya RK sendiri milik pegawai. Pengiriman ke kipApp memakai panggilan yang sama dengan tombol Tambah Rencana Kinerja di kipApp. Sudah diuji langsung pada SKP uji dan dijaga saklar admin.</div>
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Angka Kredit dari nol saat naik pangkat</b><br>Hitungan mulai lagi dari bulan kenaikan. AK dasar sebelum tanggal itu diabaikan.</div>
 </div>

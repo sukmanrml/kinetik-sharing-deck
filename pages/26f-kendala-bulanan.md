@@ -7,7 +7,7 @@
 </div>
 
 <!--
-Kendala Bulanan ada di menu Rekap Tim.
+Kendala Bulanan ada di kelompok menu Tim.
 [click] Tiap kendala satu catatan, dengan kolom yang sama seperti bagian Kendala sampai Link Bukti Dukung di kertas kerja triwulanan. Tidak ada progres per IKU di sini.
 [click] Hanya PJ tim yang mengisi. Pimpinan dan anggota membaca.
 [click] Menjelang akhir triwulan, PJ memilih triwulannya dan menyalin tabelnya ke Excel.
