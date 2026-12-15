@@ -15,5 +15,5 @@ class: text-center
 
 <!--
 Saya tutup dengan satu kalimat: kipApp tetap catatan resmi, dan Kinetik membuatnya terlihat setiap minggu.
-Terima kasih. Sekarang waktunya tanya jawab, dan saya senang bila ada yang menantang asumsi kami.
+Terima kasih. Saya senang bila ada yang ingin menantang asumsi kami, kapan pun.
 -->
