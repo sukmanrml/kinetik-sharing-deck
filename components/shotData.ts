@@ -15,7 +15,7 @@ export const shots: Record<string, ShotDef> = {
                 "n": 2,
                 "x": 47.5,
                 "y": 26,
-                "text": "Kolom Kegiatan, Capaian terisi, dan Terkirim sama seperti daftar bulan, sekarang per minggu."
+                "text": "Kolom Kegiatan dan Capaian terisi sama seperti daftar bulan, sekarang per minggu."
             }
         ]
     },
@@ -51,7 +51,7 @@ export const shots: Record<string, ShotDef> = {
                 "n": 3,
                 "x": 85,
                 "y": 45.8,
-                "text": "Status tiap kegiatan, misalnya Terkirim ke atasan."
+                "text": "Status tiap kegiatan, misalnya Selesai."
             },
             {
                 "n": 4,
@@ -97,8 +97,7 @@ export const shots: Record<string, ShotDef> = {
         "steps": [
             {"n": 1, "x": 51, "y": 22, "text": "Rencana minggu ini sudah ada atau belum."},
             {"n": 2, "x": 96, "y": 22, "text": "Capaian minggu lalu: yang sudah dan belum diisi."},
-            {"n": 3, "x": 51, "y": 49, "text": "Kegiatan bulan ini yang sudah dikirim ke atasan."},
-            {"n": 4, "x": 96, "y": 49, "text": "SKP tahun ini yang belum selesai dinilai."}
+            {"n": 3, "x": 96, "y": 49, "text": "SKP tahun ini yang belum selesai dinilai."}
         ]
     },
     "impor-kegiatan": {
@@ -138,9 +137,8 @@ export const shots: Record<string, ShotDef> = {
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
             {"n": 1, "x": 51, "y": 22, "text": "Rencana minggu ini: berapa anggota sudah membuat rencana, dan siapa yang belum."},
-            {"n": 2, "x": 96, "y": 16.5, "text": "Kegiatan ke atasan: siapa yang belum mengirim."},
-            {"n": 3, "x": 36, "y": 41, "text": "Tim yang belum punya rekap rapat mingguan minggu lalu."},
-            {"n": 4, "x": 96, "y": 41, "text": "SKP yang menunggu persetujuan pimpinan."}
+            {"n": 2, "x": 36, "y": 41, "text": "Tim yang belum punya rekap rapat mingguan minggu lalu."},
+            {"n": 3, "x": 96, "y": 41, "text": "SKP yang menunggu persetujuan pimpinan."}
         ]
     },
     "head-credit": {
@@ -342,18 +340,12 @@ export const shots: Record<string, ShotDef> = {
             },
             {
                 "n": 4,
-                "x": 60.7,
-                "y": 26.2,
-                "text": "Terkirim ke atasan: berapa kegiatan yang sudah dikirim."
-            },
-            {
-                "n": 5,
                 "x": 78.8,
                 "y": 30.6,
                 "text": "Status bulan, misalnya Belum ditulis."
             },
             {
-                "n": 6,
+                "n": 5,
                 "x": 16.8,
                 "y": 67.6,
                 "text": "Bulan yang sedang berjalan ditandai Sekarang. Klik untuk lanjut ke minggunya."

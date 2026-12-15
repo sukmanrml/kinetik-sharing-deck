@@ -10,7 +10,7 @@
 <!--
 Sebelum menunjukkan aplikasinya, saya ingin menyebut empat prinsip yang kami pegang sejak awal. Prinsip ini yang menjelaskan banyak keputusan nanti.
 [click] Satu, catat sekali. Data masuk di satu tempat, lalu berpindah ke semua rekap dan ke kipApp.
-[click] Dua, jangan menggantikan sistem resmi. kipApp tetap catatan resmi. Kita hanya membaca dan mengirim ke sana, dan yang terkirim bisa dibatalkan.
+[click] Dua, jangan menggantikan sistem resmi. kipApp tetap catatan resmi. Kita hanya membaca dan mengirim ke sana, dan yang sudah dikirim masih bisa diubah atau dihapus.
 [click] Tiga, kendali tetap di manusia. Aplikasi menyiapkan bahan, orang yang memutuskan.
 [click] Empat, fitur yang menulis ke kipApp punya saklar. Admin bisa mematikannya langsung dari halaman admin. Saya akan tunjukkan ini nanti.
 -->

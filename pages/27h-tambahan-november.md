@@ -35,15 +35,13 @@ Bagian kedua.
 # Tambahan November (3 dari 7)
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.5rem">
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Kirim ke Atasan satu triwulan</b><br>Menu baru untuk mengirim semua kegiatan satu triwulan sekaligus, dikelompokkan per RK, seperti halaman SKP triwulan di kipApp. Ini langkah kegiatan. Mengirim SKP untuk dinilai tetap langkah terpisah di SKP Saya, sesudahnya.</div>
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Ganti RK sebelum dikirim ke atasan</b><br>RK dan projek kegiatan bisa diganti selama belum dikirim, juga bila kegiatannya sudah di kipApp. Ini sama dengan form ubah di kipApp, yang sudah kami uji langsung. Berguna untuk kegiatan impor Excel yang RK-nya meleset.</div>
+<div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Ganti RK kegiatan</b><br>RK dan projek kegiatan bisa diganti, juga bila kegiatannya sudah di kipApp. Ini sama dengan form ubah di kipApp, yang sudah kami uji langsung. Berguna untuk kegiatan impor Excel yang RK-nya meleset.</div>
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Admin kepegawaian</b><br>Peran tambahan untuk petugas SDM: mengelola Pegawai, Tim Kerja, Impor AK, Angka Kredit Tim, dan arsip pegawai. Integrasi kipApp, saklar fitur, dan lihat-sebagai tetap hanya untuk admin.</div>
 </div>
 
 <!--
 Bagian terakhir.
-[click] Kirim ke Atasan: satu halaman untuk satu triwulan, maksimal 100 kegiatan per kiriman ke kipApp. Urutan biasanya: lengkapi kegiatan, kirim kegiatan di sini, lalu kirim SKP untuk dinilai di SKP Saya.
-[click] Ganti RK: kipApp sendiri mengizinkan RK diganti pada kegiatan yang belum dikirim, dan kami menguji panggilannya langsung sebelum meniru. Kegiatan impor Excel yang RK-nya salah bisa dibetulkan sendiri.
+[click] Ganti RK: kipApp sendiri mengizinkan RK kegiatan diganti, dan kami menguji panggilannya langsung sebelum meniru. Kegiatan impor Excel yang RK-nya salah bisa dibetulkan sendiri.
 [click] Admin kepegawaian: petugas SDM memegang data pegawai dan Angka Kredit tanpa harus menjadi admin penuh.
 -->
 
@@ -88,14 +86,14 @@ Hasil rapat dengan spv, bagian pertama.
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.5rem">
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Isi mingguan seperti kipApp</b><br>Tabel dan menu Aksi meniru halaman Pelaksanaan di kipApp. Dua tabel dalam satu halaman: realisasi minggu lalu, lalu rencana minggu ini. Pilihan masuk capaian SKP hanya muncul bila progres belum 100.</div>
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Kegiatan berentang tetap satu</b><br>Satu kegiatan sebulan dihitung sekali, tampil tiap minggu bertanda Lanjutan, dan realisasinya dicatat per minggu untuk rapat. Aksi Perpanjang ke minggu depan menggantikan salinan.</div>
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Lebih sedikit menu</b><br>Rekap Tim jadi satu menu dengan pilihan Mingguan, Bulanan, dan Triwulanan. Review Bersama menampilkan semua tim untuk semua PJ, dengan Excel yang memuat kolom permasalahan. Kirim ke atasan hanya sekali per triwulan, dan halamannya lebih dulu menunjukkan kegiatan yang belum lengkap.</div>
+<div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Lebih sedikit menu</b><br>Rekap Tim jadi satu menu dengan pilihan Mingguan, Bulanan, dan Triwulanan. Review Bersama menampilkan semua tim untuk semua PJ, dengan Excel yang memuat kolom permasalahan.</div>
 </div>
 
 <!--
 Hasil rapat dengan spv, bagian kedua.
 [click] Isi mingguan: tampilan dibuat sama dengan kipApp supaya dikenali.
 [click] Kegiatan sebulan satu kegiatan, realisasi per minggu.
-[click] Menu dikurangi, semua PJ bisa membaca semua tim, dan kirim ke atasan hanya per triwulan dengan pengecekan lebih dulu.
+[click] Menu dikurangi, semua PJ bisa membaca semua tim.
 -->
 
 ---
@@ -103,14 +101,14 @@ Hasil rapat dengan spv, bagian kedua.
 # Tambahan November (7 dari 7)
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.5rem">
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Simpan realisasi ikut ke kipApp</b><br>Dulu "Simpan realisasi" hanya menyimpan di Kinetik, sehingga bukti dukung dan uraian tidak sampai ke kipApp (37 kegiatan milik 10 pegawai). Sekarang kegiatan yang sudah ada di kipApp dan belum dikirim ke atasan ikut diperbarui di kipApp, dan pesannya menyebut hasilnya.</div>
+<div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Simpan realisasi ikut ke kipApp</b><br>Dulu "Simpan realisasi" hanya menyimpan di Kinetik, sehingga bukti dukung dan uraian tidak sampai ke kipApp (37 kegiatan milik 10 pegawai). Sekarang kegiatan yang sudah ada di kipApp ikut diperbarui di kipApp, dan pesannya menyebut hasilnya.</div>
 <div class="card" style="padding:.4rem .7rem;font-size:.85rem" v-click><b>Yang diisi di kipApp ikut kembali</b><br>Uraian dan bukti dukung yang diketik langsung di kipApp mengisi Kinetik saat sinkron, bila di Kinetik masih kosong. Isian Kinetik tidak pernah ditimpa. Kegiatan yang lengkap kini langsung dikirim saat disimpan, tanpa menunggu pengiriman tiap jam.</div>
-<div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Satu aturan status kegiatan</b><br>Status kegiatan (direncanakan, ada di kipApp, berjalan, selesai, terkirim, dibatalkan) kini ditetapkan di satu tempat dan mengikuti progres di kipApp. Pesan galat login dan isian kini berbahasa Indonesia.</div>
+<div class="card" style="padding:.4rem .7rem;font-size:.85rem;grid-column:span 2" v-click><b>Satu aturan status kegiatan</b><br>Status kegiatan (direncanakan, ada di kipApp, berjalan, selesai, dibatalkan) kini ditetapkan di satu tempat dan mengikuti progres di kipApp. Pesan galat login dan isian kini berbahasa Indonesia.</div>
 </div>
 
 <!--
 Perbaikan setelah rapat.
-[click] Simpan realisasi kini ikut memperbarui kipApp bila kegiatan belum dikirim ke atasan.
+[click] Simpan realisasi kini ikut memperbarui kipApp.
 [click] Uraian dan bukti dukung dari kipApp mengisi Kinetik yang kosong, tanpa menimpa.
 [click] Status kegiatan punya satu aturan, dan pesan galat berbahasa Indonesia.
 -->

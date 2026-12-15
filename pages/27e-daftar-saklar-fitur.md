@@ -5,18 +5,16 @@
 <tbody>
 <tr v-click><td>Kirim ke kipApp hanya bila lengkap</td><td>Kegiatan dikirim setelah progres 100, capaian, dan bukti dukung terisi</td><td>Menyala</td><td>Sudah</td></tr>
 <tr v-click><td>Gabungkan kegiatan berulang</td><td>Kegiatan lengkap bertulisan sama dalam satu bulan dikirim sebagai satu kegiatan dengan rentang diperpanjang</td><td>Mati</td><td>Belum</td></tr>
-<tr v-click><td>Kirim kegiatan ke atasan</td><td>Mengirim kegiatan yang sudah di kipApp agar diperiksa atasan, dan menariknya kembali</td><td>Mati sementara</td><td>Sudah</td></tr>
-<tr v-click><td>Ubah dan hapus setelah dikirim</td><td>Kegiatan di kipApp boleh diubah atau dihapus selama belum dikirim ke atasan</td><td>Menyala</td><td>Sudah</td></tr>
+<tr v-click><td>Ubah dan hapus setelah dikirim</td><td>Kegiatan di kipApp tetap boleh diubah atau dihapus</td><td>Menyala</td><td>Sudah</td></tr>
 </tbody>
 </table>
 
 <div v-click class="card warn" style="margin-top:.8rem"><b>Aturan pakainya:</b> fitur yang belum diuji langsung menulis data resmi, jadi dipakai pertama kali bersama pemiliknya dan hasilnya dicek di kipApp. Bila ada masalah, admin mematikannya dari menu Fitur tanpa menunggu pembaruan aplikasi. Data yang sudah masuk ke kipApp tidak ikut terhapus.</div>
 
 <!--
-Delapan saklar di menu Fitur, bagian pertama.
+Saklar di menu Fitur, bagian pertama.
 [click] Kirim hanya bila lengkap: menyala dan sudah diuji.
 [click] Gabungkan kegiatan berulang: mati dan belum diuji langsung. Dinyalakan bersama pemilik kegiatan.
-[click] Kirim ke atasan: sudah diuji, tetapi untuk sementara dimatikan, jadi pengiriman ke atasan dilakukan di kipApp. Selama mati, kotak Kegiatan ke atasan di Beranda pimpinan ikut disembunyikan.
 [click] Ubah dan hapus setelah dikirim: menyala dan sudah diuji.
 [click] Aturan pakai berlaku untuk semua saklar yang belum diuji.
 -->

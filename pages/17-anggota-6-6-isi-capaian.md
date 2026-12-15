@@ -12,5 +12,5 @@ Ini detail satu kegiatan. Di bagian bawah ada form Realisasi, tempat anggota men
 [click] Keempat, bukti dukung berupa link.
 [click] Kelima, uraian. Teks ini yang ikut dikirim ke kipApp.
 [click] Keenam, Salin kegiatan, untuk memakai kegiatan ini sebagai dasar kegiatan baru.
-[click] Ketujuh, simpan realisasi. Setelah itu kegiatan siap dikirim ke atasan.
+[click] Ketujuh, simpan realisasi. Setelah itu kegiatan tercatat lengkap di kipApp.
 -->
