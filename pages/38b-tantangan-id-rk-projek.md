@@ -30,6 +30,6 @@
 Ini penemuan terpenting. Daftar RK di sisi projek memakai rkproyekid, sedangkan RK di SKP pegawai memakai rkid yang lain. Kami sempat mengira tidak ada kolom penghubung.
 [click] RK di sisi SKP tidak membawa ID projek.
 [click] Tetapi ada jalur ketiga: daftar salin RK ke SKP, yaitu skp/rk/copy. ID di dalamnya sama dengan rkproyekid di sisi projek. Kami uji pada satu pegawai: 14 dari 14 cocok. Artinya RK tiap pegawai punya projek yang pasti.
-[click] Hasilnya di produksi: dari 1.247 RK pegawai, tadinya tidak satu pun punya projek. Sekarang 1.122 terhubung pasti. 125 sisanya memang tidak berada di projek mana pun di kipApp, atau teksnya tidak cocok.
+[click] Hasilnya di production: dari 1.247 RK pegawai, tadinya tidak satu pun punya projek. Sekarang 1.122 terhubung pasti. 125 sisanya memang tidak berada di projek mana pun di kipApp, atau teksnya tidak cocok.
 [click] kipApp sendiri tidak membutuhkan hubungan ini, karena kegiatan menempel ke RK SKP. e-Kinerja malah tidak punya projek. Jadi ini hanya untuk Kinetik selama kipApp masih dipakai.
 -->

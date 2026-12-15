@@ -9,9 +9,9 @@ flowchart LR
   BSSO["SSO BPS"] --> KIP
   K -->|"login dengan kata sandi tersimpan"| BSSO
   ASND["ASN Digital SSO: reCAPTCHA + MFA"] --> EK["e-Kinerja BKN (Januari 2027)"]
-  K -.->|"belum ada API: hanya berkas"| EK
+  K -.->|"belum ada API: hanya file"| EK
 ```
 
 <!--
-Ini gambaran konteks. Empat peran memakai Kinetik. Kinetik membaca dan menulis ke kipApp dengan token milik pegawai, yang didapat lewat login SSO BPS dengan kata sandi tersimpan. Mulai Januari 2027 pencatatan SKP pindah ke e-Kinerja BKN, yang dilindungi SSO ASN Digital dengan reCAPTCHA dan MFA. Belum ada API untuk Kinetik, jadi garis ke e-Kinerja putus-putus: hanya lewat berkas.
+Ini gambaran konteks. Empat peran memakai Kinetik. Kinetik membaca dan menulis ke kipApp dengan token milik pegawai, yang didapat lewat login SSO BPS dengan kata sandi tersimpan. Mulai Januari 2027 pencatatan SKP pindah ke e-Kinerja BKN, yang dilindungi SSO ASN Digital dengan reCAPTCHA dan MFA. Belum ada API untuk Kinetik, jadi garis ke e-Kinerja putus-putus: hanya lewat file.
 -->

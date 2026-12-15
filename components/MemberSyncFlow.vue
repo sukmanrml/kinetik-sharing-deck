@@ -12,27 +12,27 @@ const rows = computed(() => {
     return [
         {
             name: 'Ani', note: 'sesi masih berlaku',
-            q: c >= 1 ? { text: 'Masuk antrean', tone: 'wait' } : idle,
+            q: c >= 1 ? { text: 'Masuk queue', tone: 'wait' } : idle,
             t: c >= 2 ? { text: 'Token masih berlaku', tone: 'ok' } : idle,
             r: c >= 3 ? { text: 'Tersinkron: kegiatan, RK, status SKP', tone: 'ok' } : idle,
         },
         {
             name: 'Budi', note: 'sesi berakhir, kata sandi tersimpan benar',
-            q: c >= 1 ? { text: 'Masuk antrean', tone: 'wait' } : idle,
-            t: c >= 2 ? { text: 'Kedaluwarsa, login ulang otomatis berhasil', tone: 'ok' } : idle,
+            q: c >= 1 ? { text: 'Masuk queue', tone: 'wait' } : idle,
+            t: c >= 2 ? { text: 'Expired, login ulang otomatis berhasil', tone: 'ok' } : idle,
             r: c >= 3 ? { text: 'Tersinkron', tone: 'ok' } : idle,
         },
         {
             name: 'Citra', note: 'kata sandi SSO diganti',
-            q: c >= 1 ? { text: 'Masuk antrean', tone: 'wait' } : idle,
-            t: c >= 6 ? { text: 'Token baru dari login', tone: 'ok' } : c >= 2 ? { text: 'Kedaluwarsa, kata sandi ditolak', tone: 'bad' } : idle,
+            q: c >= 1 ? { text: 'Masuk queue', tone: 'wait' } : idle,
+            t: c >= 6 ? { text: 'Token baru dari login', tone: 'ok' } : c >= 2 ? { text: 'Expired, kata sandi ditolak', tone: 'bad' } : idle,
             r: c >= 6 ? { text: 'Sinkronisasi langsung jalan, daftar tunggu dihapus', tone: 'ok' }
                 : c >= 4 ? { text: 'Daftar tunggu: dilewati sampai ia masuk lagi', tone: 'wait' }
                     : c >= 3 ? { text: 'Daftar tunggu, diberi tahu sekali lewat lonceng', tone: 'wait' } : idle,
         },
         {
             name: 'Dedi', note: 'BPS SSO sedang mati',
-            q: c >= 1 ? { text: 'Masuk antrean', tone: 'wait' } : idle,
+            q: c >= 1 ? { text: 'Masuk queue', tone: 'wait' } : idle,
             t: c >= 5 ? { text: 'SSO kembali, login berhasil', tone: 'ok' } : c >= 2 ? { text: 'SSO tidak bisa dihubungi', tone: 'bad' } : idle,
             r: c >= 5 ? { text: 'Dicoba lagi otomatis, tersinkron', tone: 'ok' } : c >= 3 ? { text: 'Dicoba lagi tiap 30 menit, tanpa notifikasi', tone: 'wait' } : idle,
         },

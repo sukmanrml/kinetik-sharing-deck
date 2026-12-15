@@ -1,4 +1,4 @@
-# Saklar fitur kipApp (1 dari 2)
+# Feature flag kipApp (1 dari 2)
 
 <table class="cmp four">
 <thead><tr><th style="width:28%">Fitur</th><th>Yang dikerjakan</th><th style="width:15%">Sekarang</th><th style="width:17%">Diuji langsung</th></tr></thead>
@@ -21,7 +21,7 @@ Saklar di menu Fitur, bagian pertama.
 
 ---
 
-# Saklar fitur kipApp (2 dari 2)
+# Feature flag kipApp (2 dari 2)
 
 <table class="cmp four">
 <thead><tr><th style="width:28%">Fitur</th><th>Yang dikerjakan</th><th style="width:15%">Sekarang</th><th style="width:17%">Diuji langsung</th></tr></thead>

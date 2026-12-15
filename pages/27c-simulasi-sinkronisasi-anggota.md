@@ -8,8 +8,8 @@
 
 <!--
 Ini simulasi satu pagi dengan empat anggota. Warnanya: hijau berhasil, oranye menunggu, merah gagal.
-[click] Jam lima lewat dua puluh, jadwal memasukkan satu pekerjaan sinkronisasi per anggota ke antrean. Hanya anggota yang pernah masuk ke Kinetik dan punya login tersimpan.
-[click] Worker memeriksa sesi kipApp tiap anggota. Ani masih punya token yang berlaku. Budi tokennya kedaluwarsa, tetapi kata sandi yang tersimpan benar, jadi Kinetik login ulang sendiri. Citra mengganti kata sandi SSO-nya, jadi login ulang ditolak. Dedi kebetulan sedang mengalami BPS SSO mati.
+[click] Jam lima lewat dua puluh, scheduler memasukkan satu job sinkronisasi per anggota ke queue. Hanya anggota yang pernah masuk ke Kinetik dan punya login tersimpan.
+[click] Worker memeriksa sesi kipApp tiap anggota. Ani masih punya token yang berlaku. Budi tokennya expired, tetapi kata sandi yang tersimpan benar, jadi Kinetik login ulang sendiri. Citra mengganti kata sandi SSO-nya, jadi login ulang ditolak. Dedi kebetulan sedang mengalami BPS SSO mati.
 [click] Hasilnya. Ani dan Budi tersinkron: kegiatan, RK, dan status SKP-nya. Citra masuk daftar tunggu dan diberi tahu sekali lewat lonceng. Dedi dicoba lagi tiap tiga puluh menit, tanpa notifikasi, karena itu bukan salahnya.
 [click] Pagi berikutnya, Citra dilewati. Kinetik tidak mencoba kata sandi yang sudah ditolak berulang kali.
 [click] Tak lama kemudian BPS SSO kembali. Percobaan ulang untuk Dedi berhasil dan datanya tersinkron.

@@ -1,4 +1,4 @@
-# Admin: saklar fitur kipApp
+# Admin: feature flag kipApp
 
 <span v-click="1"></span><span v-click="2"></span><span v-click="3"></span>
 
