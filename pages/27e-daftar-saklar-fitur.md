@@ -16,7 +16,7 @@
 Delapan saklar di menu Fitur, bagian pertama.
 [click] Kirim hanya bila lengkap: menyala dan sudah diuji.
 [click] Gabungkan kegiatan berulang: mati dan belum diuji langsung. Dinyalakan bersama pemilik kegiatan.
-[click] Kirim ke atasan: menyala dan sudah diuji.
+[click] Kirim ke atasan: menyala dan sudah diuji. Bila dimatikan, kotak Kegiatan ke atasan di Beranda pimpinan ikut disembunyikan.
 [click] Ubah dan hapus setelah dikirim: menyala dan sudah diuji.
 [click] Aturan pakai berlaku untuk semua saklar yang belum diuji.
 -->
