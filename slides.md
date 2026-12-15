@@ -178,7 +178,7 @@ hide: true # FRA disembunyikan sementara
 ---
 
 ---
-src: ./pages/26f-kendala-bulanan.md
+src: ./pages/26f-kendala-di-rekap-bulanan.md
 hide: true # sama seperti FRA: kertas kerja triwulanan disembunyikan sementara
 ---
 
