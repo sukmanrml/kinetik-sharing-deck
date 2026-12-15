@@ -10,14 +10,14 @@
 
 <div class="grid3" style="margin-top:.9rem">
 <div v-click class="card"><span class="big">3</span><br>peran: anggota, PJ, pimpinan</div>
-<div v-click class="card"><span class="big">170+</span><br>pull request dalam beberapa minggu</div>
-<div v-click class="card"><span class="big">580+</span><br>tes otomatis yang lulus</div>
+<div v-click class="card"><span class="big">240+</span><br>pull request dalam tiga bulan</div>
+<div v-click class="card"><span class="big">830+</span><br>tes otomatis yang lulus</div>
 </div>
 
 <!--
 Supaya Bapak dan Ibu punya gambaran skala. Aplikasinya aktif sejak Oktober 2026.
 [click] Delapan puluh tiga pegawai, dua puluh lima tim, dan sembilan ribu tujuh ratus lima puluh enam kegiatan kipApp yang sudah ter-sync.
 [click] Tiga peran: anggota, penanggung jawab tim atau PJ, dan pimpinan.
-Dari sisi pembuatan: lebih dari seratus tujuh puluh pull request, yaitu paket perubahan yang ditinjau sebelum masuk, dan lebih dari lima ratus delapan puluh tes otomatis. Angka ini saya tunjukkan karena nanti kita bicara soal bagaimana tim kecil bisa menjaga mutu.
+Dari sisi pembuatan: lebih dari dua ratus empat puluh pull request, yaitu paket perubahan yang ditinjau sebelum masuk, dan lebih dari delapan ratus tiga puluh tes otomatis. Angka ini saya tunjukkan karena nanti kita bicara soal bagaimana tim kecil bisa menjaga mutu.
 Satu catatan jujur: belum ada tim yang memakainya sehari-hari. Kita masih di tahap pilot.
 -->

@@ -1,6 +1,6 @@
 # Dari spreadsheet ke aplikasi: cerita Kinetik
 
-Deck Slidev (Bahasa Indonesia, 16:9, 68 slide, sekitar 90 menit) untuk Sharing Session BPS Provinsi Sulawesi Tengah.
+Deck Slidev (Bahasa Indonesia, 16:9, 92 slide, sekitar 90 menit) untuk Sharing Session BPS Provinsi Sulawesi Tengah, Rabu 16 Desember 2026. Benang merahnya: insight dan nilai tambah Kinetik dibanding kipApp.
 Penyaji: Sukma Nirmala Dewi, S.Tr.Stat., Tim Metodologi dan Teknologi Informasi (MTI).
 
 Bagian: 1 masalah dan gagasan (15 menit), 2 walkthrough fitur dengan demo (30), 3 di balik layar (25), 4 evaluasi dan rencana tindak lanjut (10), tanya jawab (10).

@@ -48,6 +48,10 @@ src: ./pages/04-mengapa-tidak-cukup-excel-atau-kipapp-sa.md
 ---
 
 ---
+src: ./pages/v1-nilai-tambah.md
+---
+
+---
 src: ./pages/g1-prinsip-desain.md
 ---
 
@@ -220,6 +224,10 @@ src: ./pages/28a-siapa-memegang-apa.md
 ---
 
 ---
+src: ./pages/v2-insight.md
+---
+
+---
 src: ./pages/l4-demo-langsung.md
 ---
 
@@ -349,6 +357,10 @@ src: ./pages/41-langkah-berikutnya-rencana.md
 
 ---
 src: ./pages/a7-rencana-aksi.md
+---
+
+---
+src: ./pages/v3-ringkasan-nilai.md
 ---
 
 ---
