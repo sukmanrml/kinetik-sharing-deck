@@ -23,42 +23,23 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/member-add.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 35.5, "y": 28.5, "text": "Pilih projek dulu. RK yang tampil hanya RK projek itu."},
-            {"n": 2, "x": 35.5, "y": 36.5, "text": "Pilih RK. Setelah dipilih, projek terkunci; tombol Ganti RK membukanya lagi."},
-            {"n": 3, "x": 35.5, "y": 48, "text": "Tulis kegiatan, atau ambil dari List Aktivitas."},
-            {"n": 4, "x": 35.5, "y": 58, "text": "Tanggal di masa depan boleh diisi. Di form kipApp, ini ditolak."},
-            {"n": 5, "x": 35.5, "y": 68, "text": "Target dan satuan berupa angka. Progres, capaian dan bukti diisi nanti di form Realisasi."},
-            {"n": 6, "x": 62, "y": 83, "text": "Simpan. Kinetik mengirimnya ke kipApp sendiri setelah kegiatan lengkap."}
+            {"n": 1, "x": 35.5, "y": 27.3, "text": "Pilih projek. RK yang tampil hanya RK projek itu."},
+            {"n": 2, "x": 35.5, "y": 38.2, "text": "Pilih RK. Bisa juga langsung pilih RK; projeknya terisi sendiri."},
+            {"n": 3, "x": 35.5, "y": 52, "text": "Tulis kegiatan, atau ambil dari List Aktivitas."},
+            {"n": 4, "x": 35.5, "y": 65, "text": "Tanggal di masa depan boleh diisi. Di form kipApp, ini ditolak."},
+            {"n": 5, "x": 35.5, "y": 72.5, "text": "Target dan satuan berupa angka. Progres, capaian dan bukti diisi nanti di form Realisasi."},
+            {"n": 6, "x": 62, "y": 83.9, "text": "Simpan. Kinetik mengirimnya ke kipApp sendiri setelah kegiatan lengkap."}
         ]
     },
 
     "pj-week-detail": {
         "src": "/shots/pj-week-detail.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 17.4,
-                "y": 24.2,
-                "text": "Pilih tim yang dipimpin."
-            },
-            {
-                "n": 2,
-                "x": 17.4,
-                "y": 40,
-                "text": "Rencana minggu ini: kegiatan semua anggota dalam satu tabel. Tidak ada lembar Excel."
-            },
-            {
-                "n": 3,
-                "x": 85,
-                "y": 45.8,
-                "text": "Status tiap kegiatan, misalnya Selesai."
-            },
-            {
-                "n": 4,
-                "x": 88,
-                "y": 31,
-                "text": "Unduh Excel untuk bahan rapat."
-            }
+            {"n": 1, "x": 18.6, "y": 8.3, "text": "Realisasi minggu lalu: kegiatan semua anggota dalam satu tabel. Tidak ada lembar Excel."},
+            {"n": 2, "x": 30.3, "y": 23.2, "text": "Anggota yang belum membuat rencana langsung terlihat."},
+            {"n": 3, "x": 96.9, "y": 27.2, "text": "Tekan baris untuk mengisi realisasi dan permasalahan."},
+            {"n": 4, "x": 87.5, "y": 19.3, "text": "Permasalahan tiap kegiatan, bahan rapat."},
+            {"n": 5, "x": 18.6, "y": 78.6, "text": "Rencana minggu ini, dengan bentuk yang sama."}
         ]
     },
     "pj-paraphrase": {
@@ -231,43 +212,23 @@ export const shots: Record<string, ShotDef> = {
     "member-unsent-week": {
         "src": "/shots/member-unsent-week.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 17.6,
-                "y": 49.7,
-                "text": "Kegiatan baru langsung muncul di tabel Rencana minggu ini."
-            },
-            {
-                "n": 2,
-                "x": 41,
-                "y": 54.4,
-                "text": "Tiap baris menunjukkan RK dan tanggalnya, jadi mudah dicek."
-            },
-            {
-                "n": 3,
-                "x": 86.5,
-                "y": 66.9,
-                "text": "Status tiap kegiatan, misalnya Selesai."
-            },
-            {
-                "n": 4,
-                "x": 17,
-                "y": 66.9,
-                "text": "Klik barisnya untuk mengisi capaian."
-            }
+            {"n": 1, "x": 18.6, "y": 75.3, "text": "Kegiatan baru langsung muncul di tabel Rencana minggu ini."},
+            {"n": 2, "x": 33, "y": 75.3, "text": "Tiap baris menunjukkan RK dan tanggalnya, jadi mudah dicek."},
+            {"n": 3, "x": 40.6, "y": 78, "text": "Status tiap kegiatan, misalnya Selesai."},
+            {"n": 4, "x": 18.6, "y": 87.5, "text": "Klik barisnya untuk mengisi capaian."}
         ]
     },
     "member-capaian": {
         "src": "/shots/member-capaian.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 35.5, "y": 22, "text": "Detail kegiatan: tanggal, target, capaian, dan status."},
-            {"n": 2, "x": 35.5, "y": 50.5, "text": "Realisasi: capaian berupa angka, supaya bisa dijumlahkan."},
-            {"n": 3, "x": 51, "y": 50.5, "text": "Progres (%) terhitung otomatis dari capaian dibagi target. Bisa diubah."},
-            {"n": 4, "x": 35.5, "y": 61, "text": "Bukti dukung berupa link."},
-            {"n": 5, "x": 35.5, "y": 71, "text": "Uraian: teks yang ikut dikirim ke kipApp."},
-            {"n": 6, "x": 50, "y": 79, "text": "Salin kegiatan: pakai kegiatan ini sebagai dasar kegiatan baru."},
-            {"n": 7, "x": 60, "y": 79, "text": "Simpan realisasi."}
+            {"n": 1, "x": 35.5, "y": 18.4, "text": "Detail kegiatan: tanggal, target, capaian, dan status."},
+            {"n": 2, "x": 35.5, "y": 44.9, "text": "Realisasi: capaian berupa angka, supaya bisa dijumlahkan."},
+            {"n": 3, "x": 50.4, "y": 44.9, "text": "Progres (%) terhitung otomatis dari capaian dibagi target. Bisa diubah."},
+            {"n": 4, "x": 35.5, "y": 53.2, "text": "Bukti dukung berupa link."},
+            {"n": 5, "x": 35.5, "y": 62.9, "text": "Uraian: teks yang ikut dikirim ke kipApp."},
+            {"n": 6, "x": 48, "y": 86, "text": "Salin kegiatan: pakai kegiatan ini sebagai dasar kegiatan baru."},
+            {"n": 7, "x": 56, "y": 86, "text": "Simpan realisasi. Bila kegiatan sudah ada di kipApp, kipApp ikut diperbarui."}
         ]
     },
 
@@ -309,11 +270,12 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/pj-panel.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 18.6, "y": 56.2, "text": "Kelengkapan anggota: berapa anggota yang sudah mengisi capaian."},
-            {"n": 2, "x": 27.4, "y": 64.1, "text": "Pilih satu RK. Parafrase ditulis per RK."},
-            {"n": 3, "x": 91.6, "y": 71.6, "text": "Tombol Isi parafrase. Kalau sudah ada isinya, tombolnya jadi Ubah parafrase."},
-            {"n": 4, "x": 86.2, "y": 79.7, "text": "Target RK, Capaian RK, dan status Parafrase (Belum atau Sudah ditulis)."},
-            {"n": 5, "x": 18.6, "y": 97, "text": "Bukti Dukung Rapat: tambah bukti untuk minggu ini."}
+            {"n": 1, "x": 17.8, "y": 12.1, "text": "Rekap Tim: pilih Mingguan, Bulanan, atau Triwulanan."},
+            {"n": 2, "x": 18.6, "y": 25.7, "text": "Pilih tim. Semua PJ bisa membaca semua tim."},
+            {"n": 3, "x": 17.8, "y": 40.4, "text": "Isi per RK untuk menulis parafrase, atau Tabel Rapat Mingguan untuk membaca hasilnya."},
+            {"n": 4, "x": 26.6, "y": 46.6, "text": "Pilih satu RK. Parafrase ditulis per RK."},
+            {"n": 5, "x": 91.2, "y": 53.8, "text": "Tombol Isi parafrase. Kalau sudah ada isinya, tombolnya jadi Ubah parafrase."},
+            {"n": 6, "x": 93, "y": 32.4, "text": "Unduh Excel untuk bahan rapat."}
         ]
     },
 
@@ -330,36 +292,11 @@ export const shots: Record<string, ShotDef> = {
     "member-week-detail": {
         "src": "/shots/member-week-detail.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 17.4,
-                "y": 29.1,
-                "text": "Capaian minggu lalu: bahan evaluasi untuk Senin pagi."
-            },
-            {
-                "n": 2,
-                "x": 17.4,
-                "y": 45.6,
-                "text": "Rencana minggu ini: kegiatan yang direncanakan dan sudah berjalan."
-            },
-            {
-                "n": 3,
-                "x": 17.6,
-                "y": 22.6,
-                "text": "Cari kegiatan atau RK."
-            },
-            {
-                "n": 4,
-                "x": 37.2,
-                "y": 22.6,
-                "text": "Sinkronkan data saya: ambil kegiatan terbaru dari kipApp ke Kinetik. Arah sebaliknya, Kinetik ke kipApp, berjalan sendiri begitu kegiatan lengkap."
-            },
-            {
-                "n": 5,
-                "x": 90.7,
-                "y": 22.6,
-                "text": "Tambah: pintu masuk untuk menambah kegiatan atau rencana."
-            }
+            {"n": 1, "x": 18.6, "y": 24.1, "text": "Capaian minggu lalu: bahan evaluasi untuk Senin pagi."},
+            {"n": 2, "x": 18.6, "y": 64, "text": "Rencana minggu ini: kegiatan yang direncanakan dan sudah berjalan."},
+            {"n": 3, "x": 25.3, "y": 17.6, "text": "Cari kegiatan atau RK."},
+            {"n": 4, "x": 47.3, "y": 17.6, "text": "Sinkronkan data saya: ambil kegiatan terbaru dari kipApp ke Kinetik. Arah sebaliknya, Kinetik ke kipApp, berjalan sendiri begitu kegiatan lengkap."},
+            {"n": 5, "x": 93, "y": 17.6, "text": "Tambah: pintu masuk untuk menambah kegiatan atau rencana."}
         ]
     },
     "devtools": {
@@ -434,9 +371,9 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/fitur.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 58.5, "y": 20.6, "text": "Satu baris per fitur kipApp, dengan status Menyala atau Mati."},
-            {"n": 2, "x": 57.2, "y": 36.9, "text": "Tanda Belum diuji langsung untuk fitur yang menulis data resmi."},
-            {"n": 3, "x": 88.6, "y": 29.3, "text": "Satu tombol menyalakan atau mematikan, berlaku segera untuk semua pengguna."}
+            {"n": 1, "x": 41.4, "y": 18.7, "text": "Satu baris per fitur kipApp, dengan status Menyala atau Mati."},
+            {"n": 2, "x": 55.6, "y": 55.4, "text": "Tanda Belum diuji langsung untuk fitur yang menulis data resmi."},
+            {"n": 3, "x": 78.6, "y": 19.4, "text": "Satu tombol menyalakan atau mematikan, berlaku segera untuk semua pengguna."}
         ]
     },
     "skp-iki": {
