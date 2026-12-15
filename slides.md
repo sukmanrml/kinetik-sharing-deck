@@ -28,10 +28,6 @@ src: ./pages/s01-agenda.md
 ---
 
 ---
-src: ./pages/s02-konteks.md
----
-
----
 src: ./pages/s03-bagian-1.md
 ---
 
