@@ -46,10 +46,10 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/pj-paraphrase.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 35.1, "y": 52, "text": "Kontribusi anggota di kiri. PJ membaca, lalu bisa mengambil kalimatnya."},
-            {"n": 2, "x": 65.5, "y": 47.6, "text": "Parafrase PJ di kanan. Ditulis sendiri, tidak ada isi otomatis."},
-            {"n": 3, "x": 65.5, "y": 55.7, "text": "Target, satuan, dan capaian RK berupa angka."},
-            {"n": 4, "x": 54.2, "y": 64.7, "text": "Simpan. Tidak ada kunci: parafrase boleh diubah lagi kapan saja."}
+            {"n": 1, "x": 35, "y": 47.9, "text": "Kontribusi anggota di kiri. PJ membaca, lalu bisa mengambil kalimatnya."},
+            {"n": 2, "x": 65.6, "y": 47.2, "text": "Parafrase PJ di kanan. Ditulis sendiri, tidak ada isi otomatis."},
+            {"n": 3, "x": 64, "y": 55.9, "text": "Target, satuan, dan capaian RK berupa angka."},
+            {"n": 4, "x": 54.2, "y": 69.1, "text": "Simpan. Tidak ada kunci: parafrase boleh diubah lagi kapan saja."}
         ]
     },
 
@@ -57,9 +57,9 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/head-compliance.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 30.6, "y": 19.4, "text": "Ringkasan dulu: rencana minggu ini, rencana triwulan, dan jumlah yang belum punya rencana."},
-            {"n": 2, "x": 25, "y": 29.2, "text": "Nama anggota yang belum membuat rencana, per tim."},
-            {"n": 3, "x": 25.2, "y": 57.8, "text": "Tabel lengkap per tim dan minggu tersembunyi sampai tombol ini ditekan."}
+            {"n": 1, "x": 30.8, "y": 16.6, "text": "Ringkasan dulu: rencana minggu ini, rencana triwulan, dan jumlah yang belum punya rencana."},
+            {"n": 2, "x": 24.6, "y": 29.3, "text": "Nama anggota yang belum membuat rencana, per tim."},
+            {"n": 3, "x": 25.3, "y": 80.9, "text": "Tabel lengkap per tim dan minggu tersembunyi sampai tombol ini ditekan."}
         ]
     },
     "fra-bulanan": {
@@ -85,10 +85,10 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/impor-kegiatan.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 33, "y": 20, "text": "Pilih minggu untuk baris tanpa tanggal, lalu pilih file Excel."},
-            {"n": 2, "x": 28, "y": 31, "text": "Ringkasan: baris siap, perlu pilih RK, dan tidak bisa diimpor."},
-            {"n": 3, "x": 83, "y": 41, "text": "Pilih RK bila Kinetik tidak bisa menentukannya sendiri."},
-            {"n": 4, "x": 94, "y": 31, "text": "Impor. Kegiatan masuk sebagai rencana, tidak dikirim ke kipApp."}
+            {"n": 1, "x": 42, "y": 22.6, "text": "Pilih minggu untuk baris tanpa tanggal, lalu pilih file Excel."},
+            {"n": 2, "x": 34, "y": 36.2, "text": "Ringkasan: baris siap, perlu pilih RK, sudah ada, dan tidak bisa diimpor."},
+            {"n": 3, "x": 76.4, "y": 49.6, "text": "Pilih RK bila Kinetik tidak bisa menentukannya sendiri."},
+            {"n": 4, "x": 93.7, "y": 36.2, "text": "Impor. Kegiatan masuk sebagai rencana, tidak dikirim ke kipApp."}
         ]
     },
     "review-bersama": {
@@ -125,30 +125,10 @@ export const shots: Record<string, ShotDef> = {
     "head-credit": {
         "src": "/shots/head-credit.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 38,
-                "y": 19,
-                "text": "Saring status: Siap diusulkan, Hampir, Berjalan, Jenjang puncak, Bukan JF."
-            },
-            {
-                "n": 2,
-                "x": 44.3,
-                "y": 32,
-                "text": "Menuju pangkat atau jenjang berikutnya."
-            },
-            {
-                "n": 3,
-                "x": 58.2,
-                "y": 31.5,
-                "text": "Angka kredit terkumpul dibanding yang dibutuhkan."
-            },
-            {
-                "n": 4,
-                "x": 89,
-                "y": 32,
-                "text": "Status: Siap diusulkan atau Hampir."
-            }
+            {"n": 1, "x": 55.5, "y": 13.7, "text": "Saring status: Siap diusulkan, Hampir, Berjalan, Jenjang puncak, dan Bukan JF bila ada."},
+            {"n": 2, "x": 50.4, "y": 27, "text": "Menuju pangkat atau jenjang berikutnya."},
+            {"n": 3, "x": 64.4, "y": 26.5, "text": "Angka kredit terkumpul dibanding yang dibutuhkan."},
+            {"n": 4, "x": 93, "y": 27, "text": "Status: Siap diusulkan atau Hampir."}
         ]
     },
     "head-fra": {
@@ -183,30 +163,10 @@ export const shots: Record<string, ShotDef> = {
     "org": {
         "src": "/shots/org.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 16.5,
-                "y": 15.3,
-                "text": "Cari nama pegawai atau tim."
-            },
-            {
-                "n": 2,
-                "x": 17.8,
-                "y": 22,
-                "text": "Satker dan kepala selalu pinned di paling atas."
-            },
-            {
-                "n": 3,
-                "x": 18,
-                "y": 27.5,
-                "text": "Tim yang sedang dilihat pinned di bawahnya."
-            },
-            {
-                "n": 4,
-                "x": 19.4,
-                "y": 46,
-                "text": "Ketua tim ditandai. Klik satu orang untuk melihat semua tim tempat ia berada."
-            }
+            {"n": 1, "x": 29.6, "y": 15.3, "text": "Cari nama pegawai atau tim."},
+            {"n": 2, "x": 27.5, "y": 21.9, "text": "Satker dan kepala selalu pinned di paling atas."},
+            {"n": 3, "x": 25, "y": 27.6, "text": "Tim yang sedang dilihat pinned di bawahnya."},
+            {"n": 4, "x": 27.6, "y": 34.2, "text": "Ketua tim ditandai. Klik satu orang untuk melihat semua tim tempat ia berada."}
         ]
     },
     "member-unsent-week": {
@@ -236,10 +196,10 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/pj-months.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 26.2, "y": 13.3, "text": "Pilih tim yang dipimpin."},
-            {"n": 2, "x": 40, "y": 20.9, "text": "Jumlah kegiatan tim di tiap bulan."},
-            {"n": 3, "x": 57, "y": 20.9, "text": "RK dengan kegiatan dan RK sudah ditulis: selisihnya adalah RK yang masih perlu parafrase."},
-            {"n": 4, "x": 83.8, "y": 62.2, "text": "Status bulan: Belum ada kegiatan, Belum ditulis, Sedang ditulis, atau Selesai ditulis. Klik satu bulan untuk lanjut."}
+            {"n": 1, "x": 29.6, "y": 19.8, "text": "Pilih tim yang dipimpin."},
+            {"n": 2, "x": 40.1, "y": 27.4, "text": "Jumlah kegiatan tim di tiap bulan."},
+            {"n": 3, "x": 60.4, "y": 27.4, "text": "RK dengan kegiatan dan RK sudah ditulis: selisihnya adalah RK yang masih perlu parafrase."},
+            {"n": 4, "x": 83.8, "y": 72.9, "text": "Status bulan: Belum ada kegiatan, Belum ditulis, Sedang ditulis, atau Selesai ditulis. Klik satu bulan untuk lanjut."}
         ]
     },
 
@@ -312,59 +272,59 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/skp-saya.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 34.4, "y": 14.8, "text": "SKP Tahunan dengan tiga tahap. Atasan yang menetapkan, di halaman Persetujuan SKP atau di kipApp."},
-            {"n": 2, "x": 77.8, "y": 54, "text": "Status tiap triwulan sama seperti di kipApp: Sedang dibuat, Sedang diperiksa, Dinilai."},
-            {"n": 3, "x": 34.8, "y": 68.2, "text": "Triwulan yang belum punya SKP: tombol Buat SKP."}
+            {"n": 1, "x": 40.8, "y": 17.8, "text": "SKP Tahunan dengan tiga tahap. Atasan yang menetapkan, di halaman Persetujuan SKP atau di kipApp."},
+            {"n": 2, "x": 83.4, "y": 39.4, "text": "Status tiap triwulan sama seperti di kipApp: Sedang dibuat, Sedang diperiksa, Dinilai."},
+            {"n": 3, "x": 34.8, "y": 81.9, "text": "Triwulan yang belum punya SKP: tombol Buat SKP."}
         ]
     },
     "skp-buat": {
         "src": "/shots/skp-buat.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 38, "y": 45.9, "text": "Centang RK SKP Tahunan yang masuk ke triwulan ini."},
-            {"n": 2, "x": 59.7, "y": 61.1, "text": "Buat SKP. Di kipApp SKP triwulannya langsung ada."}
+            {"n": 1, "x": 36.6, "y": 49.3, "text": "Centang RK SKP Tahunan yang masuk ke triwulan ini."},
+            {"n": 2, "x": 61.6, "y": 63.3, "text": "Buat SKP. Di kipApp SKP triwulannya langsung ada."}
         ]
     },
     "skp-kirim": {
         "src": "/shots/skp-kirim.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 36.7, "y": 72.7, "text": "Tambah RK, selama SKP masih Sedang dibuat."},
-            {"n": 2, "x": 43.2, "y": 72.7, "text": "Kirim untuk dinilai atasan. Sesudahnya tombol ini menjadi Batalkan pengiriman."}
+            {"n": 1, "x": 34.1, "y": 92.8, "text": "Tambah RK, selama SKP masih Sedang dibuat."},
+            {"n": 2, "x": 41.8, "y": 92.8, "text": "Kirim untuk dinilai atasan. Sesudahnya tombol ini menjadi Batalkan pengiriman."}
         ]
     },
     "skp-persetujuan": {
         "src": "/shots/skp-persetujuan.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 30.3, "y": 22.0, "text": "Klik nama pegawai pada SKP triwulan untuk membuka bahan penilaian."},
-            {"n": 2, "x": 35.1, "y": 31.0, "text": "Tiap RK: jumlah kegiatan, yang selesai dan yang terkirim ke kipApp."},
-            {"n": 3, "x": 84.8, "y": 28.0, "text": "Capaian dibanding target, dengan satuan."},
-            {"n": 4, "x": 35.3, "y": 33.3, "text": "Catatan capaian yang ditulis pegawai."},
-            {"n": 5, "x": 79.2, "y": 22.2, "text": "Nilai membuka halaman penilaian di Kinetik."},
-            {"n": 6, "x": 91.8, "y": 23.3, "text": "Tetapkan atau Kembalikan: Kinetik bertanya dulu, lalu bekerja dengan akun kipApp atasan sendiri. Pegawai mendapat notifikasi."}
+            {"n": 1, "x": 29.8, "y": 22.1, "text": "Klik nama pegawai pada SKP triwulan untuk membuka bahan penilaian."},
+            {"n": 2, "x": 39.3, "y": 32.9, "text": "Tiap RK: jumlah kegiatan, yang selesai dan yang terkirim ke kipApp."},
+            {"n": 3, "x": 86.2, "y": 28.8, "text": "Capaian dibanding target, dengan satuan."},
+            {"n": 4, "x": 40, "y": 35.1, "text": "Catatan capaian yang ditulis pegawai."},
+            {"n": 5, "x": 81.2, "y": 22.3, "text": "Nilai membuka halaman penilaian di Kinetik."},
+            {"n": 6, "x": 86.4, "y": 22.3, "text": "Kembalikan: Kinetik bertanya dulu, lalu bekerja dengan akun kipApp atasan sendiri. Pegawai mendapat notifikasi."}
         ]
     },
     "skp-nilai": {
         "src": "/shots/skp-nilai.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 43.8, "y": 20.7, "text": "Bahan penilaian dari Kinetik ada di halaman yang sama dengan form nilai."},
-            {"n": 2, "x": 81.4, "y": 54.4, "text": "Nilai 0 sampai 100 untuk tiap RK."},
-            {"n": 3, "x": 80.9, "y": 58.2, "text": "Tingkat muncul sendiri: 99 ke atas di atas ekspektasi, 80 sampai 98 sesuai, di bawah 80 di bawah ekspektasi."},
-            {"n": 4, "x": 54.1, "y": 59.1, "text": "Umpan balik, boleh dikosongkan."},
-            {"n": 5, "x": 81.4, "y": 61.9, "text": "Simpan: nilai langsung masuk ke kipApp dengan akun atasan."},
-            {"n": 6, "x": 36.6, "y": 98.3, "text": "Tujuh perilaku BerAKHLAK dinilai dengan cara yang sama, lalu Selesai menilai."}
+            {"n": 1, "x": 36.5, "y": 20.8, "text": "Bahan penilaian dari Kinetik ada di halaman yang sama dengan form nilai."},
+            {"n": 2, "x": 81.4, "y": 61.8, "text": "Nilai 0 sampai 100 untuk tiap RK."},
+            {"n": 3, "x": 80.8, "y": 65.6, "text": "Tingkat muncul sendiri: 99 ke atas di atas ekspektasi, 80 sampai 98 sesuai, di bawah 80 di bawah ekspektasi."},
+            {"n": 4, "x": 54.1, "y": 66.4, "text": "Umpan balik, boleh dikosongkan."},
+            {"n": 5, "x": 81.4, "y": 69.3, "text": "Simpan: nilai langsung masuk ke kipApp dengan akun atasan."},
+            {"n": 6, "x": 36.5, "y": 55.9, "text": "Tujuh perilaku BerAKHLAK dinilai dengan cara yang sama, lalu Selesai menilai."}
         ]
     },
     "proyek-kipapp": {
         "src": "/shots/proyek-kipapp.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 31.4, "y": 20.9, "text": "Pilih tim dulu. Daftar RK Ketua dimuat dari kipApp."},
-            {"n": 2, "x": 40, "y": 36.7, "text": "RK Ketua tempat proyek digantung di kipApp."},
-            {"n": 3, "x": 65.6, "y": 36.9, "text": "Belum ada RK Ketua? Buat dari sini, dengan memilih IKI JPT."},
-            {"n": 4, "x": 66.9, "y": 92.7, "text": "Simpan: proyek dibuat di Kinetik dan di kipApp dengan akun PJ."}
+            {"n": 1, "x": 31.4, "y": 21, "text": "Pilih tim dulu. Daftar RK Ketua dimuat dari kipApp."},
+            {"n": 2, "x": 40.1, "y": 36.8, "text": "RK Ketua tempat proyek digantung di kipApp."},
+            {"n": 3, "x": 65.6, "y": 37, "text": "Belum ada RK Ketua? Buat dari sini, dengan memilih IKI JPT."},
+            {"n": 4, "x": 67, "y": 89.4, "text": "Simpan: proyek dibuat di Kinetik dan di kipApp dengan akun PJ."}
         ]
     },
     "fitur": {
@@ -380,9 +340,9 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/skp-iki.png",
         "url": "kinetik.bpssulteng.id (contoh data, belum dinyalakan)",
         "steps": [
-            {"n": 1, "x": 34.8, "y": 45.8, "text": "Tiap RK menampilkan IKI-nya. RK tanpa IKI menahan pengiriman SKP."},
-            {"n": 2, "x": 58, "y": 71.8, "text": "IKI ditulis dengan targetnya dalam satu kalimat, minimal 10 huruf."},
-            {"n": 3, "x": 34.7, "y": 80.7, "text": "Simpan IKI: dibuat di kipApp dengan akun anggota."},
+            {"n": 1, "x": 42, "y": 27.1, "text": "Tiap RK menampilkan IKI-nya. RK tanpa IKI menahan pengiriman SKP."},
+            {"n": 2, "x": 58, "y": 35.3, "text": "IKI ditulis dengan targetnya dalam satu kalimat, minimal 10 huruf."},
+            {"n": 3, "x": 34.7, "y": 44.4, "text": "Simpan IKI: dibuat di kipApp dengan akun anggota."},
             {"n": 4, "x": 41.8, "y": 87.3, "text": "Setelah semua RK punya IKI, SKP bisa dikirim untuk dinilai."}
         ]
     },
@@ -390,10 +350,10 @@ export const shots: Record<string, ShotDef> = {
         "src": "/shots/panduan.png",
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
-            {"n": 1, "x": 90.6, "y": 3.4, "text": "Tombol Panduan halaman ada di pojok kanan atas, di halaman yang punya panduan."},
-            {"n": 2, "x": 19.7, "y": 13.3, "text": "Bagian yang dijelaskan disorot, sisanya digelapkan."},
-            {"n": 3, "x": 26.9, "y": 27.8, "text": "Kotak penjelasan singkat untuk bagian itu."},
-            {"n": 4, "x": 34.1, "y": 35.2, "text": "Lanjut ke bagian berikutnya. Esc menutup panduan."}
+            {"n": 1, "x": 90.6, "y": 3.5, "text": "Tombol Panduan halaman ada di pojok kanan atas, di halaman yang punya panduan."},
+            {"n": 2, "x": 23.6, "y": 13.3, "text": "Bagian yang dijelaskan disorot, sisanya digelapkan."},
+            {"n": 3, "x": 27.1, "y": 26.6, "text": "Kotak penjelasan singkat untuk bagian itu."},
+            {"n": 4, "x": 34, "y": 33, "text": "Lanjut ke bagian berikutnya. Esc menutup panduan."}
         ]
     },
     "skp-pj": {
