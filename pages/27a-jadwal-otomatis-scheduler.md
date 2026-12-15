@@ -9,7 +9,7 @@
 <tr v-click><td>Senin 05.30</td><td>Sync angka kredit dan predikat SKP</td><td>Angka Kredit Tim tetap terbaru</td></tr>
 <tr v-click><td>Senin 09.00</td><td>Pengingat bagi yang belum punya rencana</td><td>Notifikasi ke anggota dan PJ-nya</td></tr>
 <tr v-click><td>Tiap 10 menit</td><td>Cek token kipApp yang hampir expired</td><td>Admin diberi tahu sebelum sync berhenti</td></tr>
-<tr v-click><td>Tiap jam, 05.10 sampai 18.10</td><td>Kirim rencana yang tanggalnya sudah tiba ke kipApp</td><td>Yang gagal dicoba lagi sampai tanggal selesai</td></tr>
+<tr v-click><td>Tiap jam, 05.10 sampai 18.10</td><td>Kirim kegiatan yang sudah lengkap dan tanggal mulainya tiba ke kipApp</td><td>Yang gagal dicoba lagi, paling banyak 5 kali</td></tr>
 </tbody>
 </table>
 
@@ -23,6 +23,6 @@ Selain yang dikerjakan orang, ada pekerjaan yang berjalan sendiri menurut jadwal
 [click] Tiap Senin jam setengah enam, angka kredit dan predikat SKP disinkronkan. Datanya jarang berubah, jadi seminggu sekali cukup.
 [click] Senin jam sembilan, pengingat dikirim ke anggota yang belum punya rencana, dan ringkasannya ke PJ.
 [click] Tiap sepuluh menit, Kinetik mengecek token kipApp. Kalau hampir expired, admin diberi tahu lebih dulu.
-[click] Tiap jam kerja, rencana yang tanggalnya sudah tiba dikirim ke kipApp. Kalau gagal, dicoba lagi sampai tanggal selesai. Termasuk membuat SKP triwulan baru bila belum ada.
+[click] Tiap jam kerja, kegiatan yang sudah lengkap, yaitu progres 100, capaian, dan bukti dukung terisi, dikirim ke kipApp. Kalau gagal, dicoba lagi paling banyak lima kali. Termasuk membuat SKP triwulan baru bila belum ada.
 [click] Soal cara menjalankannya: Task Scheduler di panel hosting memanggil perintah schedule run tiap lima menit, dan antrean dijalankan dari situ. Kalau sesi kipApp seorang anggota berakhir, Kinetik memperbaruinya dengan kata sandi SSO yang tersimpan. Kalau itu tidak bisa, misalnya kata sandi ditolak atau akunnya memakai OTP, anggota masuk daftar tunggu dan diberi tahu sekali lewat lonceng. Begitu ia masuk lagi ke Kinetik, sinkronisasinya yang menunggu langsung berjalan.
 -->

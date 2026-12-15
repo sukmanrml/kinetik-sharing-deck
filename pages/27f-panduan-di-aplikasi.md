@@ -10,5 +10,5 @@ Supaya pengguna baru tidak perlu membaca dokumen dulu, halaman utama punya pandu
 [click] Bagian yang dijelaskan disorot, sisanya digelapkan.
 [click] Kotak kecil menjelaskan bagian itu dalam satu atau dua kalimat.
 [click] Lanjut ke bagian berikutnya, Esc menutup. Bagian yang tidak tampil, misalnya fitur yang sedang dimatikan, dilewati otomatis.
-Saat ini panduannya ada di Rekap Mingguan, SKP Saya, Persetujuan SKP, Angka Kredit, Rekap Tim, Tambah Proyek, dan Fitur. Halaman lain menyusul bertahap.
+Saat ini panduannya ada di Rekap Mingguan, SKP Saya, Persetujuan SKP, Angka Kredit, Rekap Tim, Review Bersama, Ringkasan Rapat, Kepatuhan Rencana, Tambah Proyek, dan Fitur. Halaman lain menyusul bertahap.
 -->

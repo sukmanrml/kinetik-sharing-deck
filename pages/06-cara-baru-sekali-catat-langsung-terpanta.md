@@ -12,7 +12,7 @@
 <div v-click="2" class="step"><span class="n">1</span><b>Pegawai mencatat</b>sekali, di kipApp atau Kinetik.</div>
 <div v-click="3" class="step auto"><span class="n">2</span><b>Sync</b>kipApp dan Kinetik.<span class="tag auto-tag">otomatis</span></div>
 <div v-click="3" class="step auto"><span class="n">3</span><b>Rekap Mingguan</b>tersusun per pegawai dan tim.<span class="tag auto-tag">otomatis</span></div>
-<div v-click="4" class="step"><span class="n">4</span><b>PJ memeriksa</b>dan menulis satu parafrase per RK.</div>
+<div v-click="4" class="step"><span class="n">4</span><b>PJ memeriksa</b>dan menulis parafrase per RK.</div>
 <div v-click="4" class="step goal"><span class="n">5</span><b>Pimpinan memantau</b>lewat Beranda dan menu Monitoring.</div>
 </div>
 
@@ -28,6 +28,6 @@ Satu pekerjaan yang sama dulu dicatat dua kali, lalu di-copy berulang. Baris ata
 [click] Cara lama, lima langkah dan semuanya manual. Pegawai menulis di kipApp dan di Excel sendiri. PJ copy lembar tiap anggota ke lembar tim. Staf mengumpulkan lembar semua tim. Bahan rapat disusun manual dengan angka yang masih berupa teks. Pimpinan membaca Excel tiap tim. Pekerjaan berulang, mudah salah copy, dan pimpinan baru melihat hasilnya setelah semua lembar terkumpul.
 [click] Cara baru dimulai dari pegawai: mencatat sekali, di kipApp atau di Kinetik.
 [click] Dua tahap berikutnya otomatis, tidak ada yang mengerjakan manual: sync antara kipApp dan Kinetik, dan Rekap Mingguan yang tersusun sendiri per pegawai dan per tim.
-[click] PJ tidak lagi copy. PJ memeriksa, lalu menulis satu parafrase untuk setiap RK. Pimpinan memantau lewat Beranda dan menu Monitoring.
+[click] PJ tidak lagi copy. PJ memeriksa, lalu menulis parafrase untuk setiap RK. Pimpinan memantau lewat Beranda dan menu Monitoring.
 [click] Jadi dua dari lima tahap dikerjakan sistem.
 -->

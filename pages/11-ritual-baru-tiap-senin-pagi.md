@@ -6,7 +6,7 @@
 
 <!--
 Ini alur baru yang kami minta dari setiap tim. Setiap Senin pagi, ada satu rutinitas yang sama: mengevaluasi minggu lalu, dan merencanakan minggu ini.
-[click] Pertama, Senin pagi, evaluasi minggu lalu. Anggota mengisi capaian dan bukti. PJ menulis parafrase per RK, lalu mengunci rekap.
+[click] Pertama, Senin pagi, evaluasi minggu lalu. Anggota mengisi capaian dan bukti. PJ menulis rekap.
 [click] Kedua, masih Senin pagi, sebelum pukul sembilan: setiap anggota mengisi rencana kegiatan minggu ini di Rekap Mingguan.
 [click] Ketiga, Selasa sampai Minggu, anggota bekerja dan mencatat sekali, di kipApp atau Kinetik. Auto sync, tidak ada copy-paste.
 [click] Keempat, setelah pukul sembilan, pimpinan membuka Kepatuhan Rencana dan Beranda, untuk melihat siapa yang belum punya rencana.

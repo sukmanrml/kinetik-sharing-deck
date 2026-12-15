@@ -11,5 +11,5 @@ Ini form untuk menambah kegiatan atau rencana. Bentuknya sengaja dibuat mirip fo
 [click] Ketiga, menulis kegiatan, atau mengambilnya dari List Aktivitas.
 [click] Keempat, ini yang penting: tanggal di masa depan boleh diisi. Di form kipApp, ini ditolak, jadi di sinilah perencanaan jadi mungkin.
 [click] Kelima, target dan satuan berupa angka, jadi bisa dijumlahkan. Progres, capaian dan bukti dukung tidak diisi di sini. Semuanya nanti di form Realisasi.
-[click] Keenam, simpan. Setelah itu Kinetik mengirimnya ke kipApp pada tanggal mulai, otomatis. Alurnya ada di slide Kinetik ke kipApp.
+[click] Keenam, simpan. Setelah itu Kinetik mengirimnya ke kipApp begitu kegiatannya lengkap: progres 100, capaian, dan bukti dukung. Alurnya ada di slide Kinetik ke kipApp.
 -->

@@ -27,7 +27,7 @@ const lanes: Lane[] = [
             { label: 'Menerima lembar tiap anggota', kind: 'cut' },
             { label: 'Copy ke lembar rekap tim', kind: 'cut' },
             { label: 'Menghitung manual', kind: 'cut' },
-            { label: 'Menulis paragraf rekap di Excel', to: 'Menulis parafrase per RK, lalu mengunci', kind: 'changed' },
+            { label: 'Menulis paragraf rekap di Excel', to: 'Menulis rekap', kind: 'changed' },
             { label: 'Menyerahkan lembar rekap ke staf', kind: 'cut' },
         ],
         added: ['Memeriksa angka per RK'],
@@ -35,10 +35,10 @@ const lanes: Lane[] = [
     {
         role: 'Pimpinan',
         old: [
-            { label: 'Menunggu staf menyusun bahan', to: 'Membuka Perlu perhatian dan rekap', kind: 'changed' },
+            { label: 'Menunggu staf menyusun bahan', to: 'Membuka Review Bersama', kind: 'changed' },
             { label: 'Bertanya siapa yang belum mengisi', kind: 'cut' },
             { label: 'Membuka lembar Excel tiap tim', to: 'Membaca rekap tim di layar', kind: 'changed' },
-            { label: 'Meminta PJ memeriksa lewat pesan', to: 'PJ memeriksa sendiri di Review Bersama', kind: 'changed' },
+            { label: 'Meminta PJ memeriksa lewat pesan', to: 'PJ memeriksa di Review Bersama', kind: 'changed' },
         ],
         added: [],
     },

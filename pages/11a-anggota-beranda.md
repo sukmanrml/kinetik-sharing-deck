@@ -5,8 +5,8 @@
 <Shot id="member-beranda" :clicks="$clicks" />
 
 <!--
-Beranda anggota sekarang menjawab tiga hal untuk minggu ini, bukan dasbor penuh.
+Beranda anggota sekarang menjawab dua hal untuk minggu ini, ditambah Ringkasan Rapat tim.
 [click] Pertama, apakah rencana minggu ini sudah ada.
 [click] Kedua, berapa kegiatan minggu lalu yang capaiannya sudah diisi, dan mana yang belum.
-[click] Ketiga, posisi SKP tahun ini. Menu Monitoring, berisi capaian tim dan peringkat, hanya tampil untuk PJ, pimpinan, dan admin. Di bagian bawah Beranda ada Ringkasan Rapat tim Anda. Klik satu status untuk membaca tabel hasil rapat, tanpa kegiatan anggota lain. Tabel itu hanya memuat RK yang sudah ditulis PJ.
+[click] Ketiga, Ringkasan Rapat tim Anda. Klik satu status untuk membaca tabel hasil rapat, tanpa kegiatan anggota lain. Tabel itu hanya memuat RK yang sudah ditulis PJ. Menu Monitoring, berisi capaian tim dan peringkat, hanya tampil untuk PJ, pimpinan, dan admin.
 -->

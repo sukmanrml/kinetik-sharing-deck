@@ -28,7 +28,7 @@ export const shots: Record<string, ShotDef> = {
             {"n": 3, "x": 35.5, "y": 48, "text": "Tulis kegiatan, atau ambil dari List Aktivitas."},
             {"n": 4, "x": 35.5, "y": 58, "text": "Tanggal di masa depan boleh diisi. Di form kipApp, ini ditolak."},
             {"n": 5, "x": 35.5, "y": 68, "text": "Target dan satuan berupa angka. Progres, capaian dan bukti diisi nanti di form Realisasi."},
-            {"n": 6, "x": 62, "y": 83, "text": "Simpan. Kinetik mengirimnya ke kipApp pada tanggal mulai, otomatis atau lewat tombol Kirim ke kipApp."}
+            {"n": 6, "x": 62, "y": 83, "text": "Simpan. Kinetik mengirimnya ke kipApp sendiri setelah kegiatan lengkap."}
         ]
     },
 
@@ -97,7 +97,7 @@ export const shots: Record<string, ShotDef> = {
         "steps": [
             {"n": 1, "x": 51, "y": 22, "text": "Rencana minggu ini sudah ada atau belum."},
             {"n": 2, "x": 96, "y": 22, "text": "Capaian minggu lalu: yang sudah dan belum diisi."},
-            {"n": 3, "x": 96, "y": 49, "text": "SKP tahun ini yang belum selesai dinilai."}
+            {"n": 3, "x": 26, "y": 49, "text": "Ringkasan Rapat tim Anda. Klik status untuk membaca hasil rapat."}
         ]
     },
     "impor-kegiatan": {
@@ -137,8 +137,8 @@ export const shots: Record<string, ShotDef> = {
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
             {"n": 1, "x": 51, "y": 22, "text": "Rencana minggu ini: berapa anggota sudah membuat rencana, dan siapa yang belum."},
-            {"n": 2, "x": 36, "y": 41, "text": "Tim yang belum punya rekap rapat mingguan minggu lalu."},
-            {"n": 3, "x": 96, "y": 41, "text": "SKP yang menunggu persetujuan pimpinan."}
+            {"n": 2, "x": 96, "y": 22, "text": "Tim yang belum punya rekap rapat mingguan minggu lalu."},
+            {"n": 3, "x": 51, "y": 57, "text": "SKP yang menunggu persetujuan pimpinan."}
         ]
     },
     "head-credit": {
@@ -247,7 +247,7 @@ export const shots: Record<string, ShotDef> = {
                 "n": 3,
                 "x": 86.5,
                 "y": 66.9,
-                "text": "Status tiap kegiatan, misalnya Selesai, belum dikirim."
+                "text": "Status tiap kegiatan, misalnya Selesai."
             },
             {
                 "n": 4,
@@ -320,36 +320,11 @@ export const shots: Record<string, ShotDef> = {
     "member-months": {
         "src": "/shots/member-months.png",
         "steps": [
-            {
-                "n": 1,
-                "x": 17.3,
-                "y": 18.6,
-                "text": "Pilih tahun."
-            },
-            {
-                "n": 2,
-                "x": 36.7,
-                "y": 26.2,
-                "text": "Kegiatan: jumlah kegiatan anggota di tiap bulan."
-            },
-            {
-                "n": 3,
-                "x": 46.6,
-                "y": 26.2,
-                "text": "Capaian terisi: berapa kegiatan yang sudah ada capaiannya."
-            },
-            {
-                "n": 4,
-                "x": 78.8,
-                "y": 30.6,
-                "text": "Status bulan, misalnya Belum ditulis."
-            },
-            {
-                "n": 5,
-                "x": 16.8,
-                "y": 67.6,
-                "text": "Bulan yang sedang berjalan ditandai Sekarang. Klik untuk lanjut ke minggunya."
-            }
+            {"n": 1, "x": 17.3, "y": 13.3, "text": "Pilih tahun."},
+            {"n": 2, "x": 44.9, "y": 21, "text": "Kegiatan: jumlah kegiatan anggota di tiap bulan."},
+            {"n": 3, "x": 57.4, "y": 21, "text": "Capaian terisi: berapa kegiatan yang sudah ada capaiannya."},
+            {"n": 4, "x": 77.8, "y": 25.4, "text": "Status bulan, misalnya Belum ditulis. Capaian lengkap bila semua capaian sudah diisi."},
+            {"n": 5, "x": 24.7, "y": 70.7, "text": "Bulan yang sedang berjalan ditandai Sekarang. Klik untuk lanjut ke minggunya."}
         ]
     },
     "member-week-detail": {
@@ -377,7 +352,7 @@ export const shots: Record<string, ShotDef> = {
                 "n": 4,
                 "x": 37.2,
                 "y": 22.6,
-                "text": "Sinkronkan data saya: ambil kegiatan terbaru dari kipApp ke Kinetik. Arah sebaliknya, Kinetik ke kipApp, berjalan sendiri tiap jam kerja atau lewat tombol Kirim ke kipApp di detail kegiatan."
+                "text": "Sinkronkan data saya: ambil kegiatan terbaru dari kipApp ke Kinetik. Arah sebaliknya, Kinetik ke kipApp, berjalan sendiri begitu kegiatan lengkap."
             },
             {
                 "n": 5,
