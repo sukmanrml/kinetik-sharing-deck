@@ -10,5 +10,5 @@ class: text-center
 <p class="lead">Tiga peran, satu data</p>
 
 <!--
-Bagian dua. Saya tunjukkan aplikasinya menurut peran. Saya akan berhenti sebentar untuk demo langsung, jadi kalau jaringan bersahabat, ini bagian yang paling hidup.
+Bagian dua. Saya tunjukkan aplikasinya menurut peran.
 -->

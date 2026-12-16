@@ -220,10 +220,6 @@ src: ./pages/v2-insight.md
 ---
 
 ---
-src: ./pages/l4-demo-langsung.md
----
-
----
 src: ./pages/s05-bagian-3.md
 ---
 
