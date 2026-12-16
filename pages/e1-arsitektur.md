@@ -7,7 +7,7 @@
 <div class="step goal"><span class="n">4</span><b>kipApp</b>Dibaca dan ditulis lewat satu layer khusus.</div>
 </div>
 
-<div class="card warn" style="margin-top:1rem"><b>Kendala hosting:</b> shared hosting, tanpa akses SSH, versi PHP dan OpenSSL ditentukan penyedia. Banyak keputusan teknis lahir dari sini.</div>
+<div class="card warn" style="margin-top:1rem"><b>Kendala hosting:</b> shared hosting, tanpa akses SSH, versi PHP dan OpenSSL ditentukan penyedia. Banyak keputusan yang mempertimbangkan hal-hal ini.</div>
 
 <!--
 Gambaran teknis dalam satu slide. Tidak perlu hafal, yang penting polanya.
