@@ -329,14 +329,17 @@ src: ./pages/s06-bagian-4.md
 
 ---
 src: ./pages/l1-pelajaran.md
+hide: true
 ---
 
 ---
 src: ./pages/l2-yang-salah.md
+hide: true
 ---
 
 ---
 src: ./pages/40-status-saat-ini.md
+hide: true
 ---
 
 ---
