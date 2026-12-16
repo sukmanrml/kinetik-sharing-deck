@@ -351,7 +351,7 @@ export const shots: Record<string, ShotDef> = {
         "url": "kinetik.bpssulteng.id (contoh data)",
         "steps": [
             {"n": 1, "x": 90.6, "y": 3.5, "text": "Tombol Panduan halaman ada di pojok kanan atas, di halaman yang punya panduan."},
-            {"n": 2, "x": 23.6, "y": 13.3, "text": "Bagian yang dijelaskan disorot, sisanya digelapkan."},
+            {"n": 2, "x": 23.6, "y": 13.3, "text": "Bagian yang sedang dijelaskan tetap terang, di sini pemilih tahun. Bagian lain diredupkan."},
             {"n": 3, "x": 27.1, "y": 26.6, "text": "Kotak penjelasan singkat untuk bagian itu."},
             {"n": 4, "x": 34, "y": 33, "text": "Lanjut ke bagian berikutnya. Esc menutup panduan."}
         ]
