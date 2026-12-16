@@ -356,10 +356,12 @@ src: ./pages/v3-ringkasan-nilai.md
 
 ---
 src: ./pages/l3-mulai-di-tim-anda.md
+hide: true
 ---
 
 ---
 src: ./pages/l5-ajakan.md
+hide: true
 ---
 
 ---
